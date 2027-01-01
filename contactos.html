@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fale com a Loja de Informática: formulário de contacto, morada, telefone e mapa.">
+    <title>Contactos | Loja de Informática</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <script src="js/loja.js" defer></script>
+</head>
+<body>
+    <header id="topo">
+        <h1>Loja de Informática</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contactos.html" aria-current="page">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Fale connosco</h2>
+        <p>Tem dúvidas sobre um produto ou quer fazer uma encomenda? Preencha o formulário e respondemos no próprio dia.</p>
+
+        <!-- action="#": the data is not sent anywhere yet (in the PHP course it goes to a PHP page) -->
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Os seus dados</legend>
+
+                <p class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required minlength="3" autocomplete="name">
+                </p>
+                <p class="campo">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="nome@exemplo.pt" autocomplete="email">
+                </p>
+                <p class="campo">
+                    <label for="telefone">Telefone (opcional)</label>
+                    <input type="tel" id="telefone" name="telefone" autocomplete="tel">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Como prefere ser contactado?</legend>
+                <input type="radio" id="pref-email" name="preferencia" value="email" checked>
+                <label for="pref-email">Por email</label>
+                <input type="radio" id="pref-telefone" name="preferencia" value="telefone">
+                <label for="pref-telefone">Por telefone</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>A sua mensagem</legend>
+
+                <p class="campo">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="">Escolha um assunto</option>
+                        <option value="encomenda">Encomenda</option>
+                        <option value="reparacao">Reparação</option>
+                        <option value="outro">Outro assunto</option>
+                    </select>
+                </p>
+                <p class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" cols="40" required maxlength="1000"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                    <label for="newsletter">Quero receber as promoções por email</label>
+                </p>
+            </fieldset>
+
+            <p><button type="submit">Enviar mensagem</button></p>
+        </form>
+
+        <section>
+            <h2>Onde estamos</h2>
+            <iframe width="560" height="315"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-8.62%2C41.14%2C-8.60%2C41.15&amp;layer=mapnik"
+                    title="Mapa com a localização da loja"
+                    loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <div class="rodape-colunas">
+            <section>
+                <h2>Loja de Informática</h2>
+                <p>Computadores, periféricos e acessórios, com garantia de 3 anos.</p>
+            </section>
+            <section>
+                <h2>Contactos</h2>
+                <address>
+                    Rua das Flores, 123<br>
+                    4000-000 Porto<br>
+                    <a href="mailto:geral@loja.pt">geral@loja.pt</a><br>
+                    <a href="tel:+351220000000">22 000 0000</a>
+                </address>
+            </section>
+            <section>
+                <h2>Horário</h2>
+                <p>
+                    Segunda a sexta: 9h00 às 19h00<br>
+                    Sábado: 10h00 às 16h00
+                </p>
+            </section>
+        </div>
+        <p class="direitos"><small>&copy; 2027 Loja de Informática · <a href="#topo">Voltar ao topo</a></small></p>
+    </footer>
+</body>
+</html>

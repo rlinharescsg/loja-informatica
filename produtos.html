@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portáteis, monitores e ratos da Loja de Informática, com preços e garantia.">
+    <title>Produtos | Loja de Informática</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <script src="js/loja.js" defer></script>
+</head>
+<body>
+    <header id="topo">
+        <h1>Loja de Informática</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html" aria-current="page">Produtos</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Produtos</h2>
+
+        <div class="lista-produtos">
+            <article class="produto destaque">
+                <span class="etiqueta">Mais vendido</span>
+                <h3>Portátil de 15 polegadas</h3>
+                <img src="img/portatil.png" alt="Portátil de 15 polegadas" width="300" height="225">
+                <p>Leve e rápido, ideal para estudar e trabalhar.</p>
+                <p>Preço: <strong><span class="preco">649,90 &euro;</span></strong></p>
+            </article>
+
+            <article class="produto">
+                <h3>Monitor de 24 polegadas</h3>
+                <img src="img/monitor.png" alt="Monitor de 24 polegadas" width="300" height="225">
+                <p>Imagem Full HD, com cores fiéis e pouco consumo.</p>
+                <p>Preço: <strong><span class="preco">139,90 &euro;</span></strong></p>
+            </article>
+
+            <article class="produto">
+                <h3>Rato sem fios</h3>
+                <img src="img/rato.png" alt="Rato sem fios" width="300" height="225">
+                <p>Confortável, silencioso e com pilha para um ano.</p>
+                <p>Preço: <strong><span class="preco">19,90 &euro;</span></strong></p>
+            </article>
+        </div>
+
+        <section>
+            <h2>Tabela de preços</h2>
+            <div class="tabela-responsiva">
+                <table>
+                    <caption>Preços e garantia dos produtos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Produto</th>
+                            <th scope="col">Preço</th>
+                            <th scope="col">Garantia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Portátil de 15 polegadas</td>
+                            <td>649,90 &euro;</td>
+                            <td>3 anos</td>
+                        </tr>
+                        <tr>
+                            <td>Monitor de 24 polegadas</td>
+                            <td>139,90 &euro;</td>
+                            <td>3 anos</td>
+                        </tr>
+                        <tr>
+                            <td>Rato sem fios</td>
+                            <td>19,90 &euro;</td>
+                            <td>2 anos</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Preços com IVA incluído.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="rodape-colunas">
+            <section>
+                <h2>Loja de Informática</h2>
+                <p>Computadores, periféricos e acessórios, com garantia de 3 anos.</p>
+            </section>
+            <section>
+                <h2>Contactos</h2>
+                <address>
+                    Rua das Flores, 123<br>
+                    4000-000 Porto<br>
+                    <a href="mailto:geral@loja.pt">geral@loja.pt</a><br>
+                    <a href="tel:+351220000000">22 000 0000</a>
+                </address>
+            </section>
+            <section>
+                <h2>Horário</h2>
+                <p>
+                    Segunda a sexta: 9h00 às 19h00<br>
+                    Sábado: 10h00 às 16h00
+                </p>
+            </section>
+        </div>
+        <p class="direitos"><small>&copy; 2027 Loja de Informática · <a href="#topo">Voltar ao topo</a></small></p>
+    </footer>
+</body>
+</html>

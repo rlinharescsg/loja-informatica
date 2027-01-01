@@ -1,0 +1,425 @@
+/* ==========================================================
+   Loja de Informática: style sheet
+   1. Variables          7. Tables
+   2. Base               8. Forms
+   3. Header and menu    9. Footer
+   4. Banner            10. Larger screens (from 768px)
+   5. Page areas        11. Less movement
+   6. Products
+   ========================================================== */
+
+/* ----- 1. Variables ----- */
+:root {
+    --cor-principal: #1F5BC4;
+    --cor-escura: #1d2430;
+    --cor-destaque: #E07E4E;
+    --cor-destaque-escura: #c9663a;
+    --cor-fundo: #f4f6f8;
+    --cor-texto: #333333;
+    --cor-borda: #dde2e8;
+    --raio: 8px;
+}
+
+/* ----- 2. Base ----- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+}
+
+h2,
+h3 {
+    color: var(--cor-escura);
+}
+
+a {
+    color: var(--cor-principal);
+}
+
+a:hover {
+    color: var(--cor-destaque-escura);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--cor-destaque);
+    outline-offset: 2px;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+/* ----- 3. Header and menu ----- */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    background-color: var(--cor-escura);
+    color: #ffffff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #ffffff;
+    background-color: var(--cor-principal);
+}
+
+nav a[aria-current="page"] {
+    background-color: rgb(255 255 255 / 15%);
+}
+
+/* ----- 4. Banner ----- */
+.banner {
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    color: #ffffff;
+    background-image: linear-gradient(rgb(29 36 48 / 55%), rgb(29 36 48 / 55%)), url("../img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h2 {
+    margin: 0 0 0.5rem;
+    color: #ffffff;
+    font-size: 2rem;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.botao:hover {
+    color: #ffffff;
+    background-color: var(--cor-destaque-escura);
+}
+
+/* ----- 5. Page areas ----- */
+main,
+aside {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
+
+aside {
+    margin-bottom: 2rem;
+    border-radius: var(--raio);
+    background-image: linear-gradient(135deg, var(--cor-destaque), #f4b15e);
+    color: #ffffff;
+}
+
+aside h2 {
+    color: #ffffff;
+}
+
+/* ----- 6. Products ----- */
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.produto {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 12%);
+}
+
+.produto.destaque {
+    border: 2px solid var(--cor-destaque);
+}
+
+.produto h3 {
+    margin-top: 0;
+}
+
+.produto img {
+    display: block;
+}
+
+.produto p:last-child {
+    margin-top: auto;
+}
+
+.etiqueta {
+    align-self: flex-start;
+    margin-bottom: 0.5rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.preco {
+    color: var(--cor-destaque);
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+/* ----- 7. Tables ----- */
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+caption {
+    padding-bottom: 0.5rem;
+    text-align: left;
+    font-weight: bold;
+}
+
+th,
+td {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--cor-borda);
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--cor-fundo);
+}
+
+/* ----- 8. Forms ----- */
+fieldset {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    background-color: #ffffff;
+}
+
+legend {
+    padding: 0 0.5rem;
+    font-weight: bold;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #b8c0cc;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: var(--cor-principal);
+    outline: 2px solid rgb(31 91 196 / 25%);
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    border: 0;
+    border-radius: 4px;
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--cor-destaque-escura);
+}
+
+/* ----- 9. Footer ----- */
+footer {
+    padding: 1.5rem;
+    background-color: var(--cor-escura);
+    color: #cfd6e0;
+    font-size: 0.875rem;
+}
+
+footer h2 {
+    margin: 0 0 0.5rem;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+footer address {
+    font-style: normal;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+.rodape-colunas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.direitos {
+    margin: 1.5rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgb(255 255 255 / 15%);
+    text-align: center;
+}
+
+/* ----- 10. Larger screens (from 768px) ----- */
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .banner {
+        min-height: 60vh;
+        background-attachment: fixed;
+    }
+
+    .banner h2 {
+        font-size: 2.5rem;
+    }
+
+    button[type="submit"] {
+        width: auto;
+    }
+
+    /* Home page: banner, main content and the weekly highlight */
+    .pagina-inicial {
+        display: grid;
+        grid-template-columns: 1fr 280px;
+        grid-template-areas:
+            "cabecalho cabecalho"
+            "banner    banner"
+            "principal lateral"
+            "rodape    rodape";
+        column-gap: 1.5rem;
+    }
+
+    .pagina-inicial > header {
+        grid-area: cabecalho;
+    }
+
+    .pagina-inicial > .banner {
+        grid-area: banner;
+    }
+
+    .pagina-inicial > main {
+        grid-area: principal;
+        max-width: none;
+        margin: 0;
+    }
+
+    .pagina-inicial > aside {
+        grid-area: lateral;
+        align-self: start;
+        margin: 1.5rem 1.5rem 0 0;
+    }
+
+    .pagina-inicial > footer {
+        grid-area: rodape;
+    }
+}
+
+/* ----- 11. Less movement ----- */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+
+    .banner {
+        background-attachment: scroll;
+    }
+
+    .produto:hover {
+        transform: none;
+    }
+}
