@@ -1,2 +1,11 @@
-# loja-informatica
-Site da Loja de Informática, feito em HTML, CSS e JavaScript
+# Loja de Informática
+
+Site de uma loja de informática, feito nas aulas de HTML, CSS e JavaScript.
+
+## Páginas
+
+- Início
+- Produtos
+- Contactos
+
+Autora: Ana Silva
