@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A história da Loja de Informática, o que nos distingue e a equipa que o atende.">
+    <title>Sobre nós | Loja de Informática</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <header id="topo">
+        <h1>Loja de Informática</h1>
+        <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html" aria-current="page">Sobre nós</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="carrinho.html">Carrinho (<span id="contador-carrinho">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Sobre nós</h2>
+        <p>A Loja de Informática nasceu em 2015, numa pequena sala ao lado de uma escola secundária. Começou por reparar computadores de alunos e professores e, com o tempo, passou a vender os equipamentos que recomendava.</p>
+
+        <section>
+            <h2>A nossa história</h2>
+            <ol>
+                <li><strong>2015:</strong> abrimos como oficina de reparações.</li>
+                <li><strong>2018:</strong> começámos a vender computadores e periféricos.</li>
+                <li><strong>2022:</strong> mudámos para uma loja maior, com uma zona para experimentar os equipamentos.</li>
+                <li><strong>2027:</strong> lançámos este site, com a montra e o carrinho de compras.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>O que nos distingue</h2>
+            <ul>
+                <li>Testamos todos os equipamentos antes da entrega.</li>
+                <li>Explicamos as opções sem linguagem técnica e sem pressa.</li>
+                <li>Damos apoio técnico depois da compra, por telefone e email.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>A equipa</h2>
+            <p>Somos três: a Marta trata das vendas e das encomendas, o Pedro das reparações e o Tiago do apoio técnico. Quer conhecer-nos? <a href="contactos.html">Fale connosco</a> ou passe pela loja.</p>
+        </section>
+
+        <p><a class="botao" href="produtos.html">Ver os produtos</a></p>
+    </main>
+
+    <footer>
+        <div class="rodape-colunas">
+            <section>
+                <h2>Loja de Informática</h2>
+                <p>Computadores, periféricos e acessórios, com garantia de 3 anos.</p>
+            </section>
+            <section>
+                <h2>Contactos</h2>
+                <address>
+                    Rua das Flores, 123<br>
+                    4000-000 Porto<br>
+                    <a href="mailto:geral@loja.pt">geral@loja.pt</a><br>
+                    <a href="tel:+351220000000">22 000 0000</a>
+                </address>
+            </section>
+            <section>
+                <h2>Horário</h2>
+                <p>
+                    Segunda a sexta: 9h00 às 19h00<br>
+                    Sábado: 10h00 às 16h00
+                </p>
+            </section>
+        </div>
+        <p class="direitos"><small>&copy; <span id="ano">2027</span> Loja de Informática · <a href="#topo">Voltar ao topo</a></small></p>
+    </footer>
+</body>
+</html>
